@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #001131; /* Negro como fondo principal */
+    color: #FFFFFF; /* Texto blanco para contraste */
+    padding-top: 70px; /* Espacio para navbar fija */
+    margin: 0;
+}
+
+.navbar {
+    background-color: #001131 !important; /* Mismo azul oscuro que el footer */
+    padding: 10px 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+
+.navbar-brand img {
+    margin-right: 10px;
+    max-height: 60px; /* Tamaño más adecuado para navbar */
+    width: 60px;
+}
+
+.navbar-brand span,
+.navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.navbar-nav .nav-link {
+    color: #fff !important; /* Enlaces blancos */
+    margin-left: 15px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: #FFC107 !important; /* Amarillo dorado para activo y hover */
+    font-weight: bold;
+    text-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
+
+.navbar-toggler {
+    border-color: #fff;
+}
+.navbar-toggler-icon {
+    background-color: #fff;
+    border-radius: 2px;
+}
+
+.carousel-section, #entorno-virtual {
+    position: relative;
+}
+
+.carousel-inner img {
+    height: 400px; /* Ajusta según tus imágenes */
+    object-fit: cover;
+}
+
+.card {
+    background-color: #003087; /* Azul oscuro para cards */
+    color: #FFFFFF; /* Texto blanco en cards */
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px; /* Bordes suaves */
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.card-title {
+    color: #ffffff; /* Amarillo dorado para títulos de cards */
+}
+
+.card-animate {
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+    overflow: hidden;
+}
+.card-animate:hover {
+    transform: scale(1.05);
+}
+
+.btn-primary {
+    background-color: #D32F2F; /* Rojo para botones */
+    border-color: #D32F2F;
+    border-radius: 5px;
+}
+
+.btn-primary:hover {
+    background-color: #B71C1C; /* Rojo más oscuro al hover */
+    border-color: #B71C1C;
+}
+
+#formMessage .alert-success {
+    background-color: #FFC107; /* Amarillo dorado para éxito */
+    color: #000000; /* Texto negro para contraste */
+    border-radius: 5px;
+}
+
+#formMessage .alert-danger {
+    background-color: #D32F2F; /* Rojo para error */
+    color: #FFFFFF; /* Texto blanco para contraste */
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #001131; /* Azul oscuro para footer */
+    color: #FFFFFF;
+    padding: 0px ;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+h1, h2 {
+    color: #ffffff; 
+    font-weight: bold;
+}
+
+
+.container {
+    padding: 20px;
+}
+
+.social-footer {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  padding: 20px 0;
+}
+.social-btn img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.2s;
+}
+.social-btn:hover img {
+  transform: scale(1.1);
+}
